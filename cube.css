@@ -1,0 +1,87 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    height: 100svh;
+    perspective: 1000px;
+}
+.cube{
+    width: 200px;
+    height: 200px;
+    position: relative;
+    animation:myanimation 5s infinite linear;
+    transform-style: preserve-3d;
+}
+
+@keyframes myanimation{
+    100%{
+        transform: rotateX(360deg) rotateY(360deg);
+    }
+}
+.cube .main{
+    width: 200px;
+    height: 200px;
+    position: absolute;
+}
+.left{
+    transform: rotateY(90deg) translateZ(100px);
+    background-color: yellow;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+
+}
+.left div{
+    border: 2px solid black;
+}
+.right{
+    transform: rotateY(90deg) translateZ(-100px);
+    background-color: red;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.right div{
+    border: 2px solid black;
+}
+.top{
+    transform: rotateZ(90deg) translateZ(100px);
+    background-color: orange;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.top div{
+    border: 2px solid black;
+}
+.bottom{
+    transform: rotateZ(90deg) translateZ(-100px);
+    background-color: green;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.bottom div{
+    border: 2px solid black;
+}
+.front{
+    transform: rotateX(90deg) translateZ(100px);
+    background-color: blue;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.front div{
+    border: 2px solid black;
+}
+.back{
+    transform: rotateX(90deg) translateZ(-100px);
+    background-color: white;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.back div{
+    border: 2px solid black;
+}
